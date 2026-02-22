@@ -29,7 +29,7 @@ Select code in your IDE, then press `Ctrl+;` in pi to reference it:
 pi install npm:@pborck/pi-de
 
 # Or from git
-pi install github.com/pierre-borckmans/pide
+pi install git:github.com/pierre-borckmans/pide
 ```
 
 ### IDE Plugins
